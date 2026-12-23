@@ -1,5 +1,5 @@
 
-# survdnn <img src="https://raw.githubusercontent.com/ielbadisy/survdnn/main/inst/logo.png" align="right" height="140"/>
+# survdnn <img src="man/figures/logo.png" align="right" height="139" alt="survdnn hex logo: an argan branch with fruit" />
 
 > Deep Neural Networks for Survival Analysis using [R
 > torch](https://torch.mlverse.org/)
